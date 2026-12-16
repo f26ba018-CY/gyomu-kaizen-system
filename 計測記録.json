@@ -1,0 +1,119 @@
+{
+ "records": {
+  "B01": [
+   {
+    "task_id": "B01",
+    "person": "チョウ",
+    "seconds": 27.774,
+    "proc_sec": 0.005352,
+    "confirm_sec": 14.225,
+    "common_sec": 13.543,
+    "session_total_sec": 27.774,
+    "session_tasks": 1,
+    "session_id": "20261216143241550871",
+    "mode": "単独",
+    "auto_ok": true,
+    "human_ok": true,
+    "auto_msg": "自動照合OK: 見積明細.csv(30行)",
+    "note": "",
+    "input": "E:\\randomfiles\\school\\teamDevelop\\よいお年を\\業務データ\\B01_見積金額の算出",
+    "at": "2026-12-16T14:33:09"
+   },
+   {
+    "task_id": "B01",
+    "person": "チョウ",
+    "seconds": 16.452,
+    "proc_sec": 0.003858,
+    "confirm_sec": 15.467,
+    "common_sec": 0.981,
+    "session_total_sec": 16.452,
+    "session_tasks": 1,
+    "session_id": "20261216143737990470",
+    "mode": "単独",
+    "auto_ok": true,
+    "human_ok": true,
+    "auto_msg": "自動照合OK: 見積明細.csv(30行)",
+    "note": "",
+    "input": "E:\\randomfiles\\school\\teamDevelop\\よいお年を\\業務データ\\B01_見積金額の算出",
+    "at": "2026-12-16T14:37:54"
+   },
+   {
+    "task_id": "B01",
+    "person": "チョウ",
+    "seconds": 9.993,
+    "proc_sec": 0.004269,
+    "confirm_sec": 4.681,
+    "common_sec": 5.308,
+    "session_total_sec": 9.993,
+    "session_tasks": 1,
+    "session_id": "20261216143759873346",
+    "mode": "単独",
+    "auto_ok": true,
+    "human_ok": true,
+    "auto_msg": "自動照合OK: 見積明細.csv(30行)",
+    "note": "",
+    "input": "E:\\randomfiles\\school\\teamDevelop\\よいお年を\\業務データ\\B01_見積金額の算出",
+    "at": "2026-12-16T14:38:09"
+   },
+   {
+    "task_id": "B01",
+    "person": "チョウ",
+    "seconds": 19.355,
+    "proc_sec": 0.00507,
+    "confirm_sec": 14.818,
+    "common_sec": 4.532,
+    "session_total_sec": 19.355,
+    "session_tasks": 1,
+    "session_id": "20261216143833912843",
+    "mode": "単独",
+    "auto_ok": true,
+    "human_ok": true,
+    "auto_msg": "自動照合OK: 見積明細.csv(30行)",
+    "note": "",
+    "input": "E:\\randomfiles\\school\\teamDevelop\\よいお年を\\業務データ\\B01_見積金額の算出",
+    "at": "2026-12-16T14:38:53"
+   }
+  ],
+  "B51": [
+   {
+    "task_id": "B51",
+    "person": "チョウ",
+    "seconds": 18.046,
+    "proc_sec": 0.005186,
+    "confirm_sec": 16.88,
+    "common_sec": 1.161,
+    "session_total_sec": 18.046,
+    "session_tasks": 1,
+    "session_id": "20261216144252536879",
+    "mode": "単独",
+    "auto_ok": true,
+    "human_ok": true,
+    "auto_msg": "自動照合OK: 受付台帳.csv(20行)",
+    "note": "",
+    "input": "E:\\randomfiles\\school\\teamDevelop\\よいお年を\\業務データ\\B51_受信メールから注文受付台帳を作成",
+    "at": "2026-12-16T14:43:10"
+   }
+  ],
+  "B02": [
+   {
+    "task_id": "B02",
+    "person": "チョウ",
+    "seconds": 39.47,
+    "proc_sec": 0.004015,
+    "confirm_sec": 31.729,
+    "common_sec": 7.737,
+    "session_total_sec": 39.47,
+    "session_tasks": 1,
+    "session_id": "20261216145542335870",
+    "mode": "単独",
+    "auto_ok": true,
+    "human_ok": true,
+    "auto_msg": "自動照合OK: 督促一覧.csv(14行)",
+    "note": "",
+    "input": "E:\\randomfiles\\school\\teamDevelop\\よいお年を\\業務データ\\B02_未回答見積の督促一覧",
+    "at": "2026-12-16T14:56:21"
+   }
+  ]
+ },
+ "other_dept_sec": {}
+}
